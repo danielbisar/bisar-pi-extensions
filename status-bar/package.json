@@ -1,0 +1,7 @@
+{
+  "name": "pi-status-bar-extension",
+  "private": true,
+  "dependencies": {
+    "tiktoken": "^1.0.22"
+  }
+}
